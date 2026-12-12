@@ -53,3 +53,5 @@ For expenses without a usable receipt, use **Manual expense** (app bar button on
 
 ## Expenses screen
 **Expenses** (`/expenses`, fifth primary navigation destination) lists every expense in `users/{uid}/expenses` in real time, newest first. It defaults to Approved; switch to Draft or All and filter by month, payment method and source. The footer shows the exact total of the filtered rows (integer cents). A Draft row opens the draft editor; an Approved row opens a read-only detail at `/expenses/:id`. The screen is read-only, needs no new index or rules (one listener on the whole collection, filtered client-side), and uses a list on mobile and a data table on md+.
+
+## To force commit
